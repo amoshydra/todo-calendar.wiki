@@ -1,42 +1,22 @@
-# Documentation
 
-## User requirements:
-1. User is able to sign in
-1. User is able to sign out
-1. User is able to enter task into the app
-2. User is able to select which calendars to view
-3. User is able to select which calendars to add task to
+## Background
+### Potential users
+- Freelancers who would like to keep track of their working hours
+- Users who would like to plan ahead of what they need to do
+- Users who would like to have an overview of the things they need to do.
 
-## Functional requirement:
-### Authentication
-1. App is able to sign in the user
-1. App is able to sign out the user
+### Existing solution
+**Google calendar** is a good place to allow users to use its calendar as a to-do planner. It allow user to quickly expand the duration of the calendar entry by pulling the edges, and allow user to quickly relocate the entry’s timeslot.
 
-### Basic
-1. App is able to retreive the primary calendar from the user account
-1. App is able to read a list of events from the user account
-1. App is able to create an entry to a calendar
-1. App is able to update an entry to a calendar
-1. App is able to delete an entry to a calendar
+However it is not designed for recording to-do at the calendar view. In such a case, it lack of functionality to hold unorganised tasks, managing completed task and many standard feature of an to-do app.
 
-### Work with multiple calendars
-1. App is able to retrieve a list of calendar from user account
-1. App is able to display a list of calendar for user to select
-1. App is able to retreive events from multiple selected calendar
+Most of the other existing app does not come with a calendar view that allow user to drag and drop tasks into the calendar. Or they are too complicated with too many features.
 
-### Natural input
-1. App is able to understand natural language and execute respective task
+### Proposed Solution
+A Todo app + a calender view, that allow users to quickly record down their todos and organise them easily.
 
+![](https://i.imgur.com/vZTqDqg.png)
 
-## Design:
-### User flow:
-1. [Brain dump] User will first create a list of tasks without any information for times
-1. [Planning] User can then put the task into a calendar view
-
-### Tasks:
-- Create a user interface for the application
-- Experiment with different interface:
-	- All in one view
-	![](https://i.imgur.com/vZTqDqg.png)
-    - Dump > Planning > Do
-
+### Usage flow:
+1. List down all the tasks and to-dos
+2. After all / most of the tasks has been written down, start organising the tasks into the calendar view.
